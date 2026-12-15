@@ -1,0 +1,9 @@
+# noahkell2/py-scripts
+__pycache__/
+.venv/
+*.pyc
+build/
+*.swo
+tmp/
+.pytest_cache/
+.vscode/
